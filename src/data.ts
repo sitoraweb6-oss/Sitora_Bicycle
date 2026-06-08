@@ -83,7 +83,7 @@ export const TESTIMONIALS: Testimonial[] = [
     id: 't1',
     name: 'Marcus Vance',
     role: 'Aero Dynamics Lead, F1 Team',
-    avatar: 'https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=120&h=120&q=80',
+    avatar: '/images/avatar-1.webp',
     rating: 5,
     comment: 'The frame rigidity of Cruxon Model A feels like absolute magic. The custom copper-mesh damping makes high-speed track riding and rapid downhills incredibly steady and smooth. A total game changer.'
   },
@@ -91,7 +91,7 @@ export const TESTIMONIALS: Testimonial[] = [
     id: 't2',
     name: 'Elena Rostova',
     role: 'Futurism Architect',
-    avatar: 'https://images.unsplash.com/photo-1544005313-94ddf0286df2?auto=format&fit=crop&w=120&h=120&q=80',
+    avatar: '/images/avatar-2.webp',
     rating: 5,
     comment: 'Model S is architectural poetry. It merges pure minimalist visual structure with top-tier electronic gears. The silent belt-drive is like gliding on air.'
   },
@@ -99,7 +99,7 @@ export const TESTIMONIALS: Testimonial[] = [
     id: 't3',
     name: 'Jaxon Thorne',
     role: 'Tech Prototyper & Cyber-enthusiast',
-    avatar: 'https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=120&h=120&q=80',
+    avatar: '/images/avatar-3.webp',
     rating: 5,
     comment: 'The spokeless wheel system on the Model D gets non-stop attention in the city, but its true power lies in the biometric assist. It aligns effortlessly with my rhythm.'
   }
