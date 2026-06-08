@@ -1,0 +1,78 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-display: "Space Grotesk", sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+
+  --color-navy-950: #020617;
+  --color-navy-900: #0b1329;
+  --color-navy-800: #111a36;
+  --color-navy-700: #1b2647;
+  --color-navy-600: #24345f;
+  --color-glow-blue: #3b82f6;
+  --color-glow-cyan: #60a5fa;
+  --color-copper: #3b82f6;
+}
+
+/* Custom scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+::-webkit-scrollbar-track {
+  background: #020617;
+}
+::-webkit-scrollbar-thumb {
+  background: #111a36;
+  border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #3b82f6;
+}
+
+/* Glassmorphism panel styling */
+.glass-panel {
+  background: rgba(11, 19, 41, 0.6);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border: 1px solid rgba(59, 130, 246, 0.12);
+}
+
+.glass-panel-hover {
+  transition: all 0.3s cubic-bezier(0.16, 1, 0.3, 1);
+}
+.glass-panel-hover:hover {
+  background: rgba(11, 19, 41, 0.85);
+  border-color: rgba(59, 130, 246, 0.3);
+  box-shadow: 0 10px 40px -10px rgba(59, 130, 246, 0.3);
+}
+
+/* Ambient glow highlights */
+.blue-glow {
+  filter: blur(100px);
+  opacity: 0.2;
+  background: radial-gradient(circle, #3b82f6 0%, transparent 70%);
+}
+
+.copper-glow {
+  filter: blur(100px);
+  opacity: 0.15;
+  background: radial-gradient(circle, #60a5fa 0%, transparent 70%);
+}
+
+/* Smooth layout animations elements */
+.text-glow {
+  text-shadow: 0 0 16px rgba(59, 130, 246, 0.4);
+}
+
+html {
+  scroll-behavior: smooth;
+  background-color: #020617;
+}
+
+body {
+  color: #f1f5f9;
+  overflow-x: hidden;
+}

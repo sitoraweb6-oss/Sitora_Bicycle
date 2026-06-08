@@ -1,0 +1,6 @@
+{
+  "name": "Future Bicycle Showcase",
+  "description": "A premium, dark-themed futuristic product showcase website for the Cruxon bike series, featuring interactive specifications, variant selector, and a high-contrast layout.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
