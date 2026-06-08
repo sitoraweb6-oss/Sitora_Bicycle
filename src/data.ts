@@ -8,7 +8,7 @@ export const BIKE_VARIANTS: BikeVariant[] = [
     description: 'The pinnacle of aerodynamic efficiency and computational frame customization. Engineered with a self-damping ultra-rigid copper-mesh infused carbon frame for extreme track and open-road stability.',
     year: '2026',
     price: 1250,
-    image: '/images/cruxon_model_a_1780937006535.png',
+    image: '/images/model-a.webp',
     accentColor: '#357af6', // Vibrant theme blue
     glowClass: 'blue-glow',
     specs: {
@@ -33,7 +33,7 @@ export const BIKE_VARIANTS: BikeVariant[] = [
     description: 'A pure kinetic masterpiece designed for pristine speed and architectural clarity. Carved from singular architectural-grade white alloy composites with titanium-reinforced drive internals.',
     year: '2026',
     price: 1450,
-    image: '/images/cruxon_model_s_1780937022550.png',
+    image: '/images/model-s.webp',
     accentColor: '#3b82f6', // Bright soft blue
     glowClass: 'blue-glow',
     specs: {
@@ -58,7 +58,7 @@ export const BIKE_VARIANTS: BikeVariant[] = [
     description: 'Engineered for dense urban environments and dark metropolitan roads. Features spokeless biometric-synchronous wheels and an integrated smart AI pathfinder system with real-time lidar.',
     year: '2026',
     price: 1850,
-    image: '/images/cruxon_model_d_1780937038566.png',
+    image: '/images/model-d.webp',
     accentColor: '#06b6d4', // Cyan
     glowClass: 'blue-glow',
     specs: {

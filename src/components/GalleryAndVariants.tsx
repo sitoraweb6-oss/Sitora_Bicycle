@@ -19,19 +19,19 @@ export default function GalleryAndVariants({ variants, activeVariant, onSelectVa
     {
       title: "Smart Lidar Cockpit Integration",
       desc: "An active digital curved glass heads-up navigation display. Receives and processes real-time 360-degree obstacle tracking directly into the riders vision path.",
-      image: "/images/cruxon_cockpit_1780937235412.png",
+      image: "/images/cockpit.webp",
       tag: "DIGITAL COCKPIT"
     },
     {
       title: "Mag-Lev Spokeless Hub Architecture",
       desc: "Utilizes super-conducting rare-earth magnets suspended inside a weather-sealed electromagnetic sleeve. Translates continuous motor torque with zero kinetic friction loss.",
-      image: "/images/cruxon_wheel_1780937252236.png",
+      image: "/images/wheel.webp",
       tag: "SPOKELESS WHEEL"
     },
     {
       title: "Aero Track Model A Frame Focus",
       desc: "Our gold-copper reinforcement grids embedded within the woven polymer matrix. Eliminates micro-shocks on high speed circuits.",
-      image: "/images/cruxon_model_a_1780937006535.png",
+      image: "/images/model-a.webp",
       tag: "CHASSIS SHIELD"
     }
   ];
