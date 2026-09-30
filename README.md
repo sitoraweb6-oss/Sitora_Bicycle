@@ -1,20 +1,58 @@
-<div align="center">
-<img width="1200" height="475" alt="GHBanner" src="https://ai.google.dev/static/site-assets/images/share-ais-513315318.png" />
-</div>
+# Cruxon — Futuristic Bicycle Showcase
 
-# Run and deploy your AI Studio app
+A premium, dark-themed product showcase website for the **Cruxon bike series** — a futuristic urban bicycle concept with interactive specifications and a variant selector, presented in a high-contrast, cinematic layout.
 
-This contains everything you need to run your app locally.
+## Features
 
-View your app in AI Studio: https://ai.studio/apps/74af8b8a-4930-42b9-aed3-061d5179f886
+- Interactive bicycle variant selector
+- Detailed specification views
+- Cinematic dark-theme product presentation
+- Smooth scroll-driven animations and micro-interactions
+- Fully responsive, mobile-first design
 
-## Run Locally
+## Tech Stack
 
-**Prerequisites:**  Node.js
+- **Frontend:** React 19, TypeScript 5.8, Tailwind CSS 4, Motion, Lucide icons
+- **Build:** Vite 6
+- **Backend:** Express 4, `tsx` runtime, Google Gemini AI integration
 
+## Getting Started
 
-1. Install dependencies:
-   `npm install`
-2. Set the `GEMINI_API_KEY` in [.env.local](.env.local) to your Gemini API key
-3. Run the app:
-   `npm run dev`
+### Prerequisites
+
+- Node.js 18+
+
+### Installation
+
+```bash
+npm install
+npm run dev
+```
+
+The app will be available at `http://localhost:3000`.
+
+### Build for production
+
+```bash
+npm run build
+```
+
+## Project Structure
+
+```
+├── src/            # Application source
+├── public/         # Static assets
+├── assets/         # Design assets
+├── server.ts       # Server entry
+├── index.html      # HTML entry point
+└── package.json
+```
+
+## Links
+
+- Studio: https://sitora.org
+- GitHub: https://github.com/sitoraweb6-oss
+
+---
+
+Designed and built by [Sitora Web](https://sitora.org).
